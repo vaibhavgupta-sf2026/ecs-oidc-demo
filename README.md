@@ -32,3 +32,4 @@ No AWS keys are stored in GitHub.
 The Fargate task and its public IPv4 address are billed while running. To stop them:
 `aws ecs update-service --cluster demo-cluster --service demo-service --desired-count 0`
 (The next pipeline run sets it back to 1.)
+deploy test
